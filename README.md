@@ -8,6 +8,7 @@ Here's a short descThis repository contains all my Java programs and exercises w
 | ------- |
 | [0015-3sum](https://github.com/Tanmay-262/Java_Programming/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Tanmay-262/Java_Programming/tree/master/0049-group-anagrams) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Tanmay-262/Java_Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0322-coin-change](https://github.com/Tanmay-262/Java_Programming/tree/master/0322-coin-change) |
 | [0739-daily-temperatures](https://github.com/Tanmay-262/Java_Programming/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/Tanmay-262/Java_Programming/tree/master/0977-squares-of-a-sorted-array) |
@@ -68,6 +69,7 @@ Here's a short descThis repository contains all my Java programs and exercises w
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Tanmay-262/Java_Programming/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Tanmay-262/Java_Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0225-implement-stack-using-queues](https://github.com/Tanmay-262/Java_Programming/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Tanmay-262/Java_Programming/tree/master/0232-implement-queue-using-stacks) |
 | [0739-daily-temperatures](https://github.com/Tanmay-262/Java_Programming/tree/master/0739-daily-temperatures) |
@@ -89,6 +91,7 @@ Here's a short descThis repository contains all my Java programs and exercises w
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Tanmay-262/Java_Programming/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/Tanmay-262/Java_Programming/tree/master/0739-daily-temperatures) |
 ## Dynamic Programming
 |  |
@@ -115,4 +118,8 @@ Here's a short descThis repository contains all my Java programs and exercises w
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/Tanmay-262/Java_Programming/tree/master/0322-coin-change) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Tanmay-262/Java_Programming/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
